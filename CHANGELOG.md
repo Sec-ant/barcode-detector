@@ -1,5 +1,11 @@
 # barcode-detector
 
+## 3.2.6
+
+### Patch Changes
+
+- 3fbc609: Update zxing-wasm to 3.1.9 to pick up PDF417 and QR Code decoding fixes from ZXing-C++ 3.2.2.
+
 ## 3.2.5
 
 ### Patch Changes
